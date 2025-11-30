@@ -1,0 +1,173 @@
+@font-face {
+  font-family: 'ParadiseLovesDemo-Regular';
+  src: url('../font/ParadiseLovesDemo-Regular.otf') format('opentype');
+}
+
+/* body 안에 메뉴 상자 */
+#wrap {
+    width: auto;  
+    margin: 0px;
+}
+
+body {
+  font-family: 'ParadiseLovesDemo-Regular', sans-serif;
+}
+/* body 안에 메뉴 상자 */
+#wrap {
+    width: auto;
+    margin: 0px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color:#acf1c3;
+    height: 45px;
+    position: relative;
+}
+
+/* 로고 이미지 */
+header img {
+    padding-left: 10px;
+    padding-top: 8px;
+}
+
+
+
+/* 메뉴바 */
+
+li {
+    list-style: none;
+    height: 20px;
+    margin-top: 5px;
+}
+
+.menu {
+    font-size: 25px;
+}
+
+.menu_ul {
+    display: flex;
+}
+
+.menu a {
+    color:rgb(0, 0, 0); 
+    text-decoration: none;
+    padding-right: 30px;
+}
+
+
+/* 서브메뉴: 한 줄 중앙 정렬 강제 */
+.sub-menu {
+  width: 100%;
+  display: flex;
+  justify-content: center;  /* 중앙 */
+  align-items: center;
+  margin: 20px 0 40px;
+}
+
+.sub-menu ul {
+  display: flex;            /* 가로배치 */
+  flex-wrap: nowrap;        /* 줄바꿈 금지 */
+  gap: 40px;
+  list-style: none;
+  margin: 0;                /* 기본 여백 제거 */
+  padding: 0;               /* 기본 여백 제거 */
+}
+
+.sub-menu li { 
+  /* li를 인라인블록/블록 아무거나 써도 되지만, 안전하게 block */
+  display: block;
+}
+
+.sub-menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 20px;
+  line-height: 1;           /* 줄간격로 인한 줄바꿈 예방 */
+  white-space: nowrap;      /* 긴 텍스트도 줄바꿈 금지 */
+  transition: color 0.3s ease;
+}
+
+.sub-menu a:hover {
+  color: #85a6d0;
+}
+
+.content1 b {
+  font-size: 100px;
+  display: flex;    
+  justify-content: center;
+  color: #000000;
+  text-decoration: none;
+  margin-top: 50px;
+}
+
+.content1 b:hover {
+  color: #85a6d0;
+  text-decoration: underline;
+}
+
+hr {
+  /* 테두리 제거 (브라우저 기본 스타일 초기화) */
+  border: none;
+  
+  /* 줄의 높이(두께) 지정 */
+  height: 1px; 
+  
+  /* 줄의 색상 지정 (예: 로고 색상과 비슷한 초록색) */
+  background-color: #617367; 
+  
+  /* 줄의 너비 지정 (예: 80% 또는 100% 등으로 설정 가능) */
+  width: 90%; 
+  
+  /* 위/아래 여백 지정 */
+  margin: 30px auto; 
+}
+
+section {
+  padding: 80px 0;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+
+
+#bottom {
+  text-align: center;
+  padding: 40px 0; /* 섹션 간격이 너무 넓다면 줄일 수 있습니다 */
+}
+
+
+/* #bottom 안에 있는 <a> 링크 태그에 스타일 적용 */
+#bottom a {
+  display: block;         /* 블록으로 만들어야 중앙 정렬 잘 됨 */
+  text-align: center;     /* 글씨 중앙 정렬 */
+  font-size: 24px;        /* 글씨 크기 (원하는 24px 적용) */
+  text-decoration: none;  /* 밑줄 제거 */
+  color: #000000;         /* **원하는 텍스트 색상을 명시적으로 추가** */
+  transition: color 0.3s ease; /* 호버 효과를 위해 부드러운 전환 추가 */
+  /* margin-top: 50px; 등 필요하다면 추가 */
+}
+
+/* 호버 효과를 추가하면 더욱 좋습니다 */
+#bottom a:hover {
+  color: #85a6d0;        /* 마우스를 올렸을 때 색상 */
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-top: 40px;
+}
+
+/* 반응형 */
+@media (max-width: 600px) {
+  #wrap {
+    padding: 20px;
+  }
+}
